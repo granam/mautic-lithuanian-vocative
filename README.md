@@ -19,6 +19,8 @@ hint: use `CTRL+SHIFT+V` to insert copied text without formatting, also check th
 for unwanted formatting
 - a family name is converted too, `[Darius Petrauskas|vocative]` = `Dariau Petrauskai`, and so is *ponas* before
 the name, `[ponas Jonas|vocative]` = `pone Jonai`
+- a note in brackets is left out, `[Jonas (VIP)|vocative]` = `Jonai`, and so is one in square brackets
+- formatting stays, `[<b>Jonas</b>|vocative]` = `<b>Jonai</b>`, but an alias replaces the name with its formatting
 - you can use it even in the subject of your email
 - it works also if Mautic sends emails in batches, as it does with Amazon SES, SparkPost or Mailjet
 - the gender comes from *ponas*, *ponia* or an adjective such as *Gerbiamas*, else from the ending of the name. So a
